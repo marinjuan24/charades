@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charades - Words Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Charades</h1>
+
+      <div class="setup-screen" id="setupScreen">
+        <div class="input-group">
+          <label for="wordsInput"
+            >Ingresa las palabras (separadas por comas o una por línea):</label
+          >
+          <textarea
+            id="wordsInput"
+            placeholder="Ej: Sol, Luna, Estrella, Planeta..."
+          ></textarea>
+        </div>
+
+        <div class="input-group">
+          <label for="timeInput">Time in seconds:</label>
+          <input type="number" id="timeInput" min="10" max="300" value="30" />
+        </div>
+
+        <button class="btn btn-primary" id="playBtn">Play</button>
+      </div>
+
+      <div class="game-screen" id="gameScreen">
+        <div class="timer" id="timer">30</div>
+        <div class="progress-bar">
+          <div class="progress" id="progressBar"></div>
+        </div>
+        <div class="word-display" id="wordDisplay">Ready?</div>
+
+        <div class="buttons-container">
+          <button class="btn btn-success" id="correctBtn">✓ Correct</button>
+          <button class="btn btn-danger" id="incorrectBtn">✗ No</button>
+        </div>
+      </div>
+
+      <div class="results-screen" id="resultsScreen">
+        <div class="results">
+          <h2>Results</h2>
+          <div class="score" id="score">0</div>
+          <p>palabras acertadas de <span id="totalWords">0</span></p>
+        </div>
+
+        <button class="btn btn-primary" id="restartBtn">Play again</button>
+      </div>
+    </div>
+  </body>
+</html>
